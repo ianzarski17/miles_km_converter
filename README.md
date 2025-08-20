@@ -1,2 +1,2 @@
-# miles_km_converter
+# miles-km-converter
 Converts Miles to Kilometer.
